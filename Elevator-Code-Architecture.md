@@ -1,5 +1,3 @@
-# Elevator Code Architecture
-
 ## General
 - Internally, **ALL** units should be in meters. Only use inches/feet/millimeters/encoder counts when outputting and inputting to/from shuffleboard
 - Logging should be put in Robot.java as an infrequent periodic (maybe every 100ms). We can interpolate between these values when viewing the logs as a graph
