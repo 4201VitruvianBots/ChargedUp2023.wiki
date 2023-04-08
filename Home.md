@@ -1,1 +1,1 @@
-Welcome to the ChargedUp2023 wiki!
+Welcome to the wiki for the Vitruvian Bot's primary robot repository for the 2023 season!
