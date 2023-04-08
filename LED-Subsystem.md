@@ -1,5 +1,3 @@
-# LED Subsystem
-
 ## Pre-Constructor
 
 ## Constructor
